@@ -1,0 +1,32 @@
+:root {
+    --bg-color: red;
+    --text-color: rgb(197, 255, 197);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+#title {
+    font-size: x-large;
+    text-align: center;
+    -webkit-text-stroke: 1px black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#canvas {
+    display: block;
+    margin: 0 auto;
+    border: 1px solid black;
+    width: 800px;
+    height: 1000px;
+}
+
+#control-buttons-div {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px;
+}
